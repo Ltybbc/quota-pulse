@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "quota-pulse": {
+      "command": "node",
+      "args": [
+        "--disable-warning=ExperimentalWarning",
+        "${PLUGIN_ROOT}/dist/server.mjs"
+      ],
+      "env": {
+        "PLUGIN_DATA": "${PLUGIN_DATA}"
+      },
+      "timeoutSeconds": 60
+    }
+  }
+}

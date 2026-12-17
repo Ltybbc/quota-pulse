@@ -1,0 +1,13 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "quota-pulse",
+  "displayName": "Quota Pulse",
+  "version": "0.1.0",
+  "description": "Local-only Antigravity token budget monitor, per-project usage analytics, and zero-token task checklist.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Open Quota Pulse to inspect my 5h and 7d token budget and burn rate",
+    "Show top projects by API-equivalent cost and cache hit rate in Quota Pulse",
+    "Open Quota Pulse tasks checklist to queue my next workspace task"
+  ]
+}
